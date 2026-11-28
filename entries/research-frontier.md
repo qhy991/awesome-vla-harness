@@ -66,6 +66,56 @@ action realization 与 trajectory regulation 相关干预，
 
 ---
 
+## robot-harness
+
+### RoboEvo²
+
+- Paper: <https://arxiv.org/abs/2611.34675>
+
+通过 harness 与 VLA policy 的共同演化，把开放式推理中发现的技能沉淀为高效控制策略，
+并在固定计算预算下递归改进机器人执行能力。
+
+### RoboHarness-RL
+
+- Paper: <https://arxiv.org/abs/2611.32016>
+
+用监督微调和多轮强化学习提升紧凑开源 VLM 的工具调用能力，
+让其在机器人 harness 中完成 perception、planning 与 control。
+
+### Embo-Harness
+
+- Paper: <https://arxiv.org/abs/2611.31201>
+
+系统分析 frontier multimodal model 直接作为 policy 时的机器人 harness 组件、
+感知、记忆、工具与闭环控制设计。
+
+### Embodied-Harness
+
+- Paper: <https://arxiv.org/abs/2611.27689>
+
+通过 Actor 与 Reflector 双 Agent 在不更新模型参数的情况下改进执行 harness，
+将失败归因和执行证据转化为可复用操作流程。
+
+### CRAFT
+
+- Paper: <https://arxiv.org/abs/2611.19952>
+
+研究人类纠正的作用范围，区分单次情境约束与长期泛化规则，
+并在不重训机器人技能的情况下进行 scope-aware adaptation。
+
+---
+
+## navigation-harness
+
+### NavRSI
+
+- Paper: <https://arxiv.org/abs/2611.27499>
+
+围绕冻结 LLM 的视觉语言导航 harness 进行递归自我改进，
+从闭环经验中优化工具、记忆、Agent 角色和交互策略。
+
+---
+
 ## Harness Evolution 评测 checklist
 
 提交此类工作时，请在 PR 中回答：

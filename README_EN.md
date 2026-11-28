@@ -70,6 +70,12 @@ refreshed by GitHub Actions with an explicit `fetched_at` timestamp.
 - [Rethinking the Evaluation of Harness Evolution for Agents](https://arxiv.org/abs/2607.12227)
 - [HarnessDev](https://arxiv.org/abs/2609.01437)
 - [HarnessCompass](https://arxiv.org/abs/2608.01918)
+- [RoboEvo²](https://arxiv.org/abs/2611.34675) — recursive robot harness-policy co-evolution
+- [RoboHarness-RL](https://arxiv.org/abs/2611.32016) — reinforcement learning for tool-using VLM robot harnesses
+- [Embo-Harness](https://arxiv.org/abs/2611.31201) — systematic study of frontier-model-as-policy robot harnesses
+- [Embodied-Harness](https://arxiv.org/abs/2611.27689) — recursive harness improvement without updating model parameters
+- [NavRSI](https://arxiv.org/abs/2611.27499) — recursive harness self-improvement for vision-and-language navigation
+- [CRAFT](https://arxiv.org/abs/2611.19952) — scope-aware adaptation for robot-agent harnesses
 
 ## Contributing
 

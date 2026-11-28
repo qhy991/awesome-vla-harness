@@ -152,6 +152,24 @@ English version: [README_EN.md](README_EN.md)
 - [HarnessCompass](https://arxiv.org/abs/2608.01918)
   — 约束式、component-wise automatic harness evolution。
 
+- [RoboEvo²](https://arxiv.org/abs/2611.34675)
+  — 机器人 harness 与 VLA policy 的递归共同演化。
+
+- [RoboHarness-RL](https://arxiv.org/abs/2611.32016)
+  — 通过多轮强化学习提升 VLM 机器人 harness 的工具调用能力。
+
+- [Embo-Harness](https://arxiv.org/abs/2611.31201)
+  — Frontier-model-as-policy 机器人 harness 的组件研究。
+
+- [Embodied-Harness](https://arxiv.org/abs/2611.27689)
+  — 不改模型参数，用执行证据递归改进机器人 harness。
+
+- [NavRSI](https://arxiv.org/abs/2611.27499)
+  — 面向视觉语言导航的递归 harness 自我改进。
+
+- [CRAFT](https://arxiv.org/abs/2611.19952)
+  — 带作用域感知适应的机器人 Agent Harness。
+
 详见 [entries/research-frontier.md](entries/research-frontier.md)。
 
 ## Quickstarts
