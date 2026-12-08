@@ -70,12 +70,12 @@ refreshed by GitHub Actions with an explicit `fetched_at` timestamp.
 - [Rethinking the Evaluation of Harness Evolution for Agents](https://arxiv.org/abs/2607.12227)
 - [HarnessDev](https://arxiv.org/abs/2609.01437)
 - [HarnessCompass](https://arxiv.org/abs/2608.01918)
-- [RoboEvo²](https://arxiv.org/abs/2611.34675) — recursive robot harness-policy co-evolution
-- [RoboHarness-RL](https://arxiv.org/abs/2611.32016) — reinforcement learning for tool-using VLM robot harnesses
-- [Embo-Harness](https://arxiv.org/abs/2611.31201) — systematic study of frontier-model-as-policy robot harnesses
-- [Embodied-Harness](https://arxiv.org/abs/2611.27689) — recursive harness improvement without updating model parameters
-- [NavRSI](https://arxiv.org/abs/2611.27499) — recursive harness self-improvement for vision-and-language navigation
-- [CRAFT](https://arxiv.org/abs/2611.19952) — scope-aware adaptation for robot-agent harnesses
+- [RoboEvo²](https://arxiv.org/abs/2611.34675) — recursive robot harness-policy co-evolution. First author: Chenzhi Liu. Corresponding: Xiaojuan Qi. Affiliation: CUHK-Shenzhen; CityU HK; HKU; Zhejiang University; SUSTech.
+- [RoboHarness-RL](https://arxiv.org/abs/2611.32016) — reinforcement learning for tool-using VLM robot harnesses. First author: Liyang Li. Corresponding: Chunhua Shen. Affiliation: Zhejiang University; State Key Lab of CAD & CG.
+- [Embo-Harness](https://arxiv.org/abs/2611.31201) — systematic study of frontier-model-as-policy robot harnesses. First author: Xiao-Ming Wu. Corresponding: Chen Change Loy. Affiliation: NTU; ACE Robotics; SenseTime; Xiamen University; Lenovo Robotics Lab; University of Connecticut.
+- [Embodied-Harness](https://arxiv.org/abs/2611.27689) — recursive harness improvement without updating model parameters. First author: Zhenxuan Fan. Corresponding: Wenqiao Zhang. Affiliation: Zhejiang University; Huazhong University of Science and Technology.
+- [NavRSI](https://arxiv.org/abs/2611.27499) — recursive harness self-improvement for vision-and-language navigation. First author: Guangzhao Dai. Corresponding: Bin Zhu. Affiliation: Singapore Management University; Renmin University of China; Fudan University; NJUST.
+- [CRAFT](https://arxiv.org/abs/2611.19952) — scope-aware adaptation for robot-agent harnesses. First author: Peng Zhang. Corresponding: -. Affiliation: Australian National University.
 
 ## Contributing
 

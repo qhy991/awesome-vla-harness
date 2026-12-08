@@ -33,8 +33,10 @@
 2. 在对应 `entries/*.md` 中添加短描述；
 3. 使用官方仓库、官方文档、项目主页或原始论文作为来源；
 4. 标明代码和数据 License；
-5. 填写 `last_verified: YYYY-MM-DD`；
-6. **不要手工填写 Stars 等动态指标**（`github_snapshot` 由 CI 注入）。
+5. 填写 `first_author`、`corresponding_author` 和 `affiliation`；论文未明确
+   标注通讯作者时使用 `-`，不要按作者顺序推断；
+6. 填写 `last_verified: YYYY-MM-DD`；
+7. **不要手工填写 Stars 等动态指标**（`github_snapshot` 由 CI 注入）。
 
 项目描述应尽量控制在两句话内，不使用：
 

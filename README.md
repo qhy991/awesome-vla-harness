@@ -154,21 +154,27 @@ English version: [README_EN.md](README_EN.md)
 
 - [RoboEvo²](https://arxiv.org/abs/2611.34675)
   — 机器人 harness 与 VLA policy 的递归共同演化。
+  First author: Chenzhi Liu · Corresponding: Xiaojuan Qi · Affiliation: CUHK-Shenzhen; CityU HK; HKU; Zhejiang University; SUSTech
 
 - [RoboHarness-RL](https://arxiv.org/abs/2611.32016)
   — 通过多轮强化学习提升 VLM 机器人 harness 的工具调用能力。
+  First author: Liyang Li · Corresponding: Chunhua Shen · Affiliation: Zhejiang University; State Key Lab of CAD & CG
 
 - [Embo-Harness](https://arxiv.org/abs/2611.31201)
   — Frontier-model-as-policy 机器人 harness 的组件研究。
+  First author: Xiao-Ming Wu · Corresponding: Chen Change Loy · Affiliation: NTU; ACE Robotics; SenseTime; Xiamen University; Lenovo Robotics Lab; University of Connecticut
 
 - [Embodied-Harness](https://arxiv.org/abs/2611.27689)
   — 不改模型参数，用执行证据递归改进机器人 harness。
+  First author: Zhenxuan Fan · Corresponding: Wenqiao Zhang · Affiliation: Zhejiang University; Huazhong University of Science and Technology
 
 - [NavRSI](https://arxiv.org/abs/2611.27499)
   — 面向视觉语言导航的递归 harness 自我改进。
+  First author: Guangzhao Dai · Corresponding: Bin Zhu · Affiliation: Singapore Management University; Renmin University of China; Fudan University; NJUST
 
 - [CRAFT](https://arxiv.org/abs/2611.19952)
   — 带作用域感知适应的机器人 Agent Harness。
+  First author: Peng Zhang · Corresponding: - · Affiliation: Australian National University
 
 详见 [entries/research-frontier.md](entries/research-frontier.md)。
 

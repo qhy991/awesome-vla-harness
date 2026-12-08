@@ -688,6 +688,9 @@
   organization: research
   url: https://arxiv.org/abs/2611.34675
   paper: https://arxiv.org/abs/2611.34675
+  first_author: "Chenzhi Liu"
+  corresponding_author: "Xiaojuan Qi"
+  affiliation: "The Chinese University of Hong Kong, Shenzhen; City University of Hong Kong; The University of Hong Kong; Zhejiang University; Southern University of Science and Technology"
 
   category:
     - research
@@ -721,7 +724,7 @@
     - robot-manipulation
 
   maturity: emerging
-  last_verified: 2026-11-28
+  last_verified: 2026-12-08
 
   tags:
     - robot-harness
@@ -735,6 +738,9 @@
   organization: research
   url: https://arxiv.org/abs/2611.32016
   paper: https://arxiv.org/abs/2611.32016
+  first_author: "Liyang Li"
+  corresponding_author: "Chunhua Shen"
+  affiliation: "Zhejiang University; State Key Lab of CAD & CG"
 
   category:
     - research
@@ -768,7 +774,7 @@
     - robot-manipulation
 
   maturity: emerging
-  last_verified: 2026-11-28
+  last_verified: 2026-12-08
 
   tags:
     - robot-harness
@@ -782,6 +788,9 @@
   organization: research
   url: https://arxiv.org/abs/2611.31201
   paper: https://arxiv.org/abs/2611.31201
+  first_author: "Xiao-Ming Wu"
+  corresponding_author: "Chen Change Loy"
+  affiliation: "Nanyang Technological University; ACE Robotics; SenseTime Research; Xiamen University; Lenovo Robotics Lab; University of Connecticut"
 
   category:
     - research
@@ -815,7 +824,7 @@
     - robot-manipulation
 
   maturity: emerging
-  last_verified: 2026-11-28
+  last_verified: 2026-12-08
 
   tags:
     - robot-harness
@@ -829,6 +838,9 @@
   organization: research
   url: https://arxiv.org/abs/2611.27689
   paper: https://arxiv.org/abs/2611.27689
+  first_author: "Zhenxuan Fan"
+  corresponding_author: "Wenqiao Zhang"
+  affiliation: "Zhejiang University; Huazhong University of Science and Technology"
 
   category:
     - research
@@ -862,7 +874,7 @@
     - robot-manipulation
 
   maturity: emerging
-  last_verified: 2026-11-28
+  last_verified: 2026-12-08
 
   tags:
     - robot-harness
@@ -876,6 +888,9 @@
   organization: research
   url: https://arxiv.org/abs/2611.27499
   paper: https://arxiv.org/abs/2611.27499
+  first_author: "Guangzhao Dai"
+  corresponding_author: "Bin Zhu"
+  affiliation: "Singapore Management University; Renmin University of China; Fudan University; Nanjing University of Science and Technology"
 
   category:
     - research
@@ -909,7 +924,7 @@
     - closed-loop-experience
 
   maturity: emerging
-  last_verified: 2026-11-28
+  last_verified: 2026-12-08
 
   tags:
     - navigation-harness
@@ -923,6 +938,9 @@
   organization: research
   url: https://arxiv.org/abs/2611.19952
   paper: https://arxiv.org/abs/2611.19952
+  first_author: "Peng Zhang"
+  corresponding_author: "-"
+  affiliation: "Australian National University"
 
   category:
     - research
@@ -956,7 +974,7 @@
     - robot-control
 
   maturity: emerging
-  last_verified: 2026-11-28
+  last_verified: 2026-12-08
 
   tags:
     - robot-harness

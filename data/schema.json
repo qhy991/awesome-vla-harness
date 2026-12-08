@@ -36,6 +36,9 @@
         "url": { "$ref": "#/$defs/httpUrl" },
         "docs": { "$ref": "#/$defs/httpUrl" },
         "paper": { "$ref": "#/$defs/httpUrl" },
+        "first_author": { "type": "string", "minLength": 1 },
+        "corresponding_author": { "type": "string", "minLength": 1 },
+        "affiliation": { "type": "string", "minLength": 1 },
         "description_zh": { "type": "string", "maxLength": 600 },
         "notes": { "type": "string", "maxLength": 1000 },
         "category": {
