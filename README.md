@@ -176,6 +176,18 @@ English version: [README_EN.md](README_EN.md)
   — 带作用域感知适应的机器人 Agent Harness。
   First author: Peng Zhang · Corresponding: - · Affiliation: Australian National University
 
+- [ANCHOR](https://arxiv.org/abs/2612.02981)
+  — 面向零样本导航与移动操作的 executive runtime harness。
+  First author: Aathman Tharmasanthiran · Corresponding: - · Affiliation: Cisco Systems; Purdue University
+
+- [LoopVLN](https://arxiv.org/abs/2612.08956)
+  — 耦合 reasoning 与 VLA 执行闭环的双脑导航 harness。
+  First author: Ning Yang · Corresponding: Yan Huang · Affiliation: Nanjing University; CASIA; UCAS; Beihang University; FiveAges
+
+- [Robota-RSI](https://arxiv.org/abs/2612.13193)
+  — 统一 harness 预训练、技能固化和后训练的递归自我改进框架。
+  First author: Yunze Liu · Corresponding: Han Cai · Affiliation: NVIDIA
+
 详见 [entries/research-frontier.md](entries/research-frontier.md)。
 
 ## Quickstarts

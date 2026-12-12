@@ -134,6 +134,44 @@ action realization 与 trajectory regulation 相关干预，
 
 ---
 
+## runtime-harness
+
+### ANCHOR
+
+- Paper: <https://arxiv.org/abs/2612.02981>
+- First author: Aathman Tharmasanthiran
+- Corresponding author: -
+- Affiliation: Cisco Systems, Inc.; Purdue University
+
+将任务状态、视觉 grounding 和不可逆动作控制拆出基础模型上下文，
+作为零样本导航与移动操作的 executive runtime harness。
+
+### LoopVLN
+
+- Paper: <https://arxiv.org/abs/2612.08956>
+- First author: Ning Yang
+- Corresponding author: Yan Huang
+- Affiliation: Nanjing University; Institute of Automation, Chinese Academy of Sciences; University of the Chinese Academy of Sciences; Beihang University; FiveAges
+
+用高层 reasoning 与本地 VLA 执行两个闭环组成双脑 harness，
+减少局部动作对昂贵基础模型的频繁调用。
+
+---
+
+## harness-evolution
+
+### Robota-RSI
+
+- Paper: <https://arxiv.org/abs/2612.13193>
+- First author: Yunze Liu
+- Corresponding author: Han Cai
+- Affiliation: NVIDIA
+
+在权重冻结的条件下，通过执行反馈让 coding agents 修订 harness 指令和工具，
+并统一 harness 的预训练、技能固化和后训练。
+
+---
+
 ## Harness Evolution 评测 checklist
 
 提交此类工作时，请在 PR 中回答：

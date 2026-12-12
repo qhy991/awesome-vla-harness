@@ -76,6 +76,9 @@ refreshed by GitHub Actions with an explicit `fetched_at` timestamp.
 - [Embodied-Harness](https://arxiv.org/abs/2611.27689) — recursive harness improvement without updating model parameters. First author: Zhenxuan Fan. Corresponding: Wenqiao Zhang. Affiliation: Zhejiang University; Huazhong University of Science and Technology.
 - [NavRSI](https://arxiv.org/abs/2611.27499) — recursive harness self-improvement for vision-and-language navigation. First author: Guangzhao Dai. Corresponding: Bin Zhu. Affiliation: Singapore Management University; Renmin University of China; Fudan University; NJUST.
 - [CRAFT](https://arxiv.org/abs/2611.19952) — scope-aware adaptation for robot-agent harnesses. First author: Peng Zhang. Corresponding: -. Affiliation: Australian National University.
+- [ANCHOR](https://arxiv.org/abs/2612.02981) — executive runtime harness for zero-shot navigation and mobile manipulation. First author: Aathman Tharmasanthiran. Corresponding: -. Affiliation: Cisco Systems; Purdue University.
+- [LoopVLN](https://arxiv.org/abs/2612.08956) — dual-loop harness coupling reasoning and VLA execution for navigation. First author: Ning Yang. Corresponding: Yan Huang. Affiliation: Nanjing University; CASIA; UCAS; Beihang University; FiveAges.
+- [Robota-RSI](https://arxiv.org/abs/2612.13193) — unified harness pre-training, consolidation, and post-training for robot-use agents. First author: Yunze Liu. Corresponding: Han Cai. Affiliation: NVIDIA.
 
 ## Contributing
 

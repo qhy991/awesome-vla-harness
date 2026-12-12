@@ -982,3 +982,152 @@
 
   references:
     - https://arxiv.org/abs/2611.19952
+
+- id: anchor
+  name: "ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation"
+  organization: research
+  url: https://arxiv.org/abs/2612.02981
+  paper: https://arxiv.org/abs/2612.02981
+  first_author: "Aathman Tharmasanthiran"
+  corresponding_author: "-"
+  affiliation: "Cisco Systems, Inc.; Purdue University"
+
+  category:
+    - research
+    - agent-runtime
+
+  license:
+    code: unknown
+
+  description_zh: >-
+    将任务状态、视觉 grounding 与不可逆动作的执行控制从基础模型上下文中拆出，
+    作为零样本视觉语言导航和移动操作的 executive runtime harness。
+
+  capabilities:
+    model_adapter: false
+    benchmark_adapter: false
+    scheduler: partial
+    parallel_rollout: false
+    sandbox: false
+    observability: false
+    plugin_system: none
+
+  backends:
+    - research
+
+  deployment:
+    - research
+
+  evaluation:
+    - zero-shot-navigation
+    - mobile-manipulation
+    - runtime-harness
+
+  maturity: emerging
+  last_verified: 2026-12-12
+
+  tags:
+    - runtime-harness
+    - vision-language-navigation
+
+  references:
+    - https://arxiv.org/abs/2612.02981
+
+- id: loopvln
+  name: "LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation"
+  organization: research
+  url: https://arxiv.org/abs/2612.08956
+  paper: https://arxiv.org/abs/2612.08956
+  first_author: "Ning Yang"
+  corresponding_author: "Yan Huang"
+  affiliation: "Nanjing University; Institute of Automation, Chinese Academy of Sciences; University of the Chinese Academy of Sciences; Beihang University; FiveAges"
+
+  category:
+    - research
+    - agent-runtime
+
+  license:
+    code: unknown
+
+  description_zh: >-
+    使用高层 reasoning 与本地 VLA 执行两个闭环组成双脑 harness，
+    减少日常局部动作对昂贵基础模型的频繁调用。
+
+  capabilities:
+    model_adapter: false
+    benchmark_adapter: false
+    scheduler: partial
+    parallel_rollout: false
+    sandbox: false
+    observability: false
+    plugin_system: none
+
+  backends:
+    - research
+
+  deployment:
+    - research
+
+  evaluation:
+    - vision-language-navigation
+    - dual-loop-execution
+
+  maturity: emerging
+  last_verified: 2026-12-12
+
+  tags:
+    - runtime-harness
+    - vision-language-navigation
+
+  references:
+    - https://arxiv.org/abs/2612.08956
+
+- id: robota-rsi
+  name: "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents"
+  organization: research
+  url: https://arxiv.org/abs/2612.13193
+  paper: https://arxiv.org/abs/2612.13193
+  first_author: "Yunze Liu"
+  corresponding_author: "Han Cai"
+  affiliation: "NVIDIA"
+
+  category:
+    - research
+    - harness-evolution
+
+  license:
+    code: unknown
+
+  description_zh: >-
+    固定模型权重，通过执行反馈让 coding agents 修订 harness 指令和可执行工具，
+    并统一 harness 的预训练、技能固化和后训练阶段。
+
+  capabilities:
+    model_adapter: false
+    benchmark_adapter: false
+    scheduler: false
+    parallel_rollout: false
+    sandbox: false
+    observability: false
+    plugin_system: none
+
+  backends:
+    - research
+
+  deployment:
+    - research
+
+  evaluation:
+    - recursive-harness-improvement
+    - robot-use-agents
+    - skill-consolidation
+
+  maturity: emerging
+  last_verified: 2026-12-12
+
+  tags:
+    - robot-harness
+    - recursive-self-improvement
+
+  references:
+    - https://arxiv.org/abs/2612.13193
