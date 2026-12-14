@@ -1,0 +1,104 @@
+{
+  "fetched_at": "2026-12-14T20:10:46Z",
+  "projects": [
+    {
+      "project": "vla-evaluation-harness",
+      "stats": {
+        "fetched_at": "2026-12-14T20:10:46Z",
+        "stars": 689,
+        "forks": 74,
+        "last_push": "2026-12-13T19:12:32Z",
+        "open_items": 5,
+        "archived": false
+      }
+    },
+    {
+      "project": "lerobot",
+      "stats": {
+        "fetched_at": "2026-12-14T20:10:46Z",
+        "stars": 29452,
+        "forks": 6266,
+        "last_push": "2026-12-14T18:24:55Z",
+        "open_items": 1112,
+        "archived": false
+      }
+    },
+    {
+      "project": "lm-evaluation-harness",
+      "stats": {
+        "fetched_at": "2026-12-14T20:10:46Z",
+        "stars": 14671,
+        "forks": 3929,
+        "last_push": "2026-12-14T19:04:45Z",
+        "open_items": 1528,
+        "archived": false
+      }
+    },
+    {
+      "project": "inspect-ai",
+      "stats": {
+        "fetched_at": "2026-12-14T20:10:46Z",
+        "stars": 3536,
+        "forks": 1095,
+        "last_push": "2026-12-14T19:24:16Z",
+        "open_items": 603,
+        "archived": false
+      }
+    },
+    {
+      "project": "opencompass",
+      "stats": {
+        "fetched_at": "2026-12-14T20:10:46Z",
+        "stars": 7692,
+        "forks": 949,
+        "last_push": "2026-12-14T09:35:22Z",
+        "open_items": 388,
+        "archived": false
+      }
+    },
+    {
+      "project": "lighteval",
+      "stats": {
+        "fetched_at": "2026-12-14T20:10:46Z",
+        "stars": 2605,
+        "forks": 653,
+        "last_push": "2026-11-18T00:35:15Z",
+        "open_items": 574,
+        "archived": false
+      }
+    },
+    {
+      "project": "helm",
+      "stats": {
+        "fetched_at": "2026-12-14T20:10:46Z",
+        "stars": 2990,
+        "forks": 447,
+        "last_push": "2026-09-01T01:33:19Z",
+        "open_items": 139,
+        "archived": false
+      }
+    },
+    {
+      "project": "simpler-env",
+      "stats": {
+        "fetched_at": "2026-12-14T20:10:46Z",
+        "stars": 1195,
+        "forks": 205,
+        "last_push": "2026-09-30T13:55:27Z",
+        "open_items": 34,
+        "archived": false
+      }
+    },
+    {
+      "project": "libero",
+      "stats": {
+        "fetched_at": "2026-12-14T20:10:46Z",
+        "stars": 2620,
+        "forks": 538,
+        "last_push": "2025-03-15T12:14:04Z",
+        "open_items": 111,
+        "archived": false
+      }
+    }
+  ]
+}
