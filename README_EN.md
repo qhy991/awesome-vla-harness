@@ -79,6 +79,9 @@ refreshed by GitHub Actions with an explicit `fetched_at` timestamp.
 - [ANCHOR](https://arxiv.org/abs/2612.02981) — executive runtime harness for zero-shot navigation and mobile manipulation. First author: Aathman Tharmasanthiran. Corresponding: -. Affiliation: Cisco Systems; Purdue University.
 - [LoopVLN](https://arxiv.org/abs/2612.08956) — dual-loop harness coupling reasoning and VLA execution for navigation. First author: Ning Yang. Corresponding: Yan Huang. Affiliation: Nanjing University; CASIA; UCAS; Beihang University; FiveAges.
 - [Robota-RSI](https://arxiv.org/abs/2612.13193) — unified harness pre-training, consolidation, and post-training for robot-use agents. First author: Yunze Liu. Corresponding: Han Cai. Affiliation: NVIDIA.
+- [Genie Master-Harness](https://arxiv.org/abs/2612.06958) — embodied runtime harness with a bidirectional execution protocol and retained task state for persistent multi-robot work. First author: JianHeng Song. Corresponding: -. Affiliation: -.
+- [Thinker-RSI](https://arxiv.org/abs/2612.18668) — three-system humanoid harness with dual-loop harness and policy recursive self-improvement. First author: Peng Gao. Corresponding: -. Affiliation: Thinker Team, UBTECH.
+- [Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement](https://arxiv.org/abs/2612.05648) — four-stage trajectory diagnosis supplying structured failure analysis for harness-level RSI. First author: Sida He. Corresponding: Qi Tian. Affiliation: Huawei Inc., China.
 
 ## Contributing
 

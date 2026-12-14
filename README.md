@@ -188,6 +188,18 @@ English version: [README_EN.md](README_EN.md)
   — 统一 harness 预训练、技能固化和后训练的递归自我改进框架。
   First author: Yunze Liu · Corresponding: Han Cai · Affiliation: NVIDIA
 
+- [Genie Master-Harness](https://arxiv.org/abs/2612.06958)
+  — 用双向 EEP 接口与保留任务状态、反思记忆支撑多机器人长期工作的 embodied runtime harness。
+  First author: JianHeng Song · Corresponding: - · Affiliation: -
+
+- [Thinker-RSI](https://arxiv.org/abs/2612.18668)
+  — 在 S2/S1/S0 三系统结构上做 Harness 与 Policy 双环递归自我改进的 humanoid harness。
+  First author: Peng Gao · Corresponding: - · Affiliation: Thinker Team, UBTECH
+
+- [Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement](https://arxiv.org/abs/2612.05648)
+  — 四阶段轨迹诊断流程，为 harness 级 RSI 提供结构化失败归因。
+  First author: Sida He · Corresponding: Qi Tian · Affiliation: Huawei Inc., China
+
 详见 [entries/research-frontier.md](entries/research-frontier.md)。
 
 ## Quickstarts
