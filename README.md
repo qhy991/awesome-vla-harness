@@ -1,23 +1,32 @@
-# Awesome VLA Harness
+<div align="center">
 
-> 面向研究者与工程师的 VLA / LLM / Agent Harness、评测框架、
-> 机器人学习栈、Benchmark、Runtime 与相关研究精选清单。
->
-> 中文优先；项目名称保留原文。
+# ![Awesome VLA Harness](assets/banner.svg)
 
-[![Validate](https://github.com/qhy991/awesome-vla-harness/actions/workflows/validate.yml/badge.svg)](../../actions/workflows/validate.yml)
-[![Links](https://github.com/qhy991/awesome-vla-harness/actions/workflows/links.yml/badge.svg)](../../actions/workflows/links.yml)
+连接视觉语言动作模型、机器人环境与评测任务的工具和研究。
+
+[![Validate](https://github.com/qhy991/awesome-vla-harness/actions/workflows/validate.yml/badge.svg)](https://github.com/qhy991/awesome-vla-harness/actions/workflows/validate.yml)
+[![Links](https://github.com/qhy991/awesome-vla-harness/actions/workflows/links.yml/badge.svg)](https://github.com/qhy991/awesome-vla-harness/actions/workflows/links.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
-English version: [README_EN.md](README_EN.md)
+**[English](README_EN.md) · [运行示例](#quickstarts) · [前沿研究](#research-frontier) · [架构文档](#docs) · [参与贡献](#contributing)**
+
+</div>
+
+## Contents
+
+| 任务 | 入口 |
+| :--- | :--- |
+| **评测机器人策略** | [VLA 评测](#core-vla-harnesses) · [仿真与基准](#benchmarks-and-simulators) |
+| **准备数据和环境** | [机器人学习栈](#robotics-stacks) · [数据集示例](examples/lerobot-dataset/) |
+| **评测语言模型和智能体** | [LLM 评测](#llm-evaluation-harnesses) · [Agent Harness](#agent-harnesses) |
+
+<details>
+<summary><b>收录范围、项目类型与维护状态</b></summary>
 
 ## Scope
 
 本仓库中的 **Harness** 指模型权重之外，用于连接模型、数据、任务、
 工具、机器人/仿真环境、调度、评估、监控和结果复现的基础设施。
-
-> Harness 是模型权重之外，负责将模型接入任务、环境、工具、数据与评测过程，
-> 并控制执行生命周期的一层基础设施。
 
 主要覆盖：
 
@@ -53,18 +62,7 @@ English version: [README_EN.md](README_EN.md)
 > 由 `data/projects.yaml` 中的 `github_snapshot` 字段与 GitHub Actions 自动刷新，
 > 并始终带有采样时间戳。参见 [Maturity Model](docs/maturity-model.md)。
 
-## Contents
-
-- [Core VLA Harnesses](#core-vla-harnesses)
-- [Robotics Stacks](#robotics-stacks)
-- [LLM Evaluation Harnesses](#llm-evaluation-harnesses)
-- [Agent Harnesses](#agent-harnesses)
-- [Benchmarks and Simulators](#benchmarks-and-simulators)
-- [Research Frontier](#research-frontier)
-- [Quickstarts](#quickstarts)
-- [Docs](#docs)
-- [Contributing](#contributing)
-- [License](#license)
+</details>
 
 ## Core VLA Harnesses
 
@@ -138,6 +136,8 @@ English version: [README_EN.md](README_EN.md)
 
 详见 [entries/benchmarks-simulators.md](entries/benchmarks-simulators.md)。
 
+[↑ 返回目录](#contents)
+
 ## Research Frontier
 
 - [Life-Harness](https://arxiv.org/abs/2605.22166)
@@ -201,6 +201,8 @@ English version: [README_EN.md](README_EN.md)
   First author: Sida He · Corresponding: Qi Tian · Affiliation: Huawei Inc., China
 
 详见 [entries/research-frontier.md](entries/research-frontier.md)。
+
+[↑ 返回目录](#contents)
 
 ## Quickstarts
 

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288" role="img" aria-labelledby="title description">
+<title id="title">Awesome VLA Harness</title>
+<desc id="description">Evaluation   /   Robotics   /   Runtime</desc>
+<defs>
+  <radialGradient id="art4-sky" cx=".79" cy=".54" r=".67"><stop stop-color="#a5397c" stop-opacity=".65"/><stop offset=".46" stop-color="#40204c"/><stop offset="1" stop-color="#181125"/></radialGradient>
+  <linearGradient id="art4-face" x2="1" y2="1"><stop stop-color="#ffdc8b"/><stop offset=".52" stop-color="#fa80c7"/><stop offset="1" stop-color="#a5397c"/></linearGradient>
+  <pattern id="art4-mesh" width="64" height="34" patternUnits="userSpaceOnUse"><path d="M0 0L64 34M64 0L0 34" stroke="#ffafd7" stroke-width=".7" opacity=".23"/><circle cx="32" cy="17" fill="#ffafd7" r="1.3" opacity=".6"/></pattern>
+  <linearGradient id="art4-shade"><stop offset=".55" stop-color="#181125"/><stop offset=".705" stop-color="#181125" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="288" fill="#181125"/>
+<rect width="1200" height="288" fill="url(#art4-sky)"/>
+<rect width="1200" height="288" fill="url(#art4-mesh)"/>
+<g transform="translate(942 144) scale(.94)"><g fill="none" stroke="#ffafd7">
+<ellipse cx="0" cy="79" rx="213" ry="42" stroke-dasharray="5 7"/>
+<path d="M-238 75Q-175 -123 4 -96T182 56" stroke="#ffdc8b" stroke-dasharray="5 8" stroke-width="2"/>
+<g transform="translate(-84 72)" stroke-linejoin="round">
+<path d="M-84 0l84 34v13l-84 -34z" fill="#a5397c"/>
+<path d="M84 0L0 34v13l84 -34z" fill="#40204c"/>
+<path d="M0 -34L84 0 0 34 -84 0Z" fill="#40204c"/></g>
+<ellipse cx="-84" cy="65" rx="47" ry="18" fill="#a5397c"/>
+<path d="M-128 68v-22a44 15 0 0 1 88 0v22a44 15 0 0 1 -88 0" fill="url(#art4-face)"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M-84 44L-134 -36 -22 -93 77 -38" stroke="#181125" stroke-width="56"/><path d="M-84 44L-134 -36 -22 -93 77 -38" stroke="#ffafd7" stroke-width="49"/><path d="M-84 44L-134 -36 -22 -93 77 -38" stroke="#a5397c" stroke-width="39"/><path d="M-84 44L-134 -36 -22 -93 77 -38" stroke="#40204c" stroke-width="26"/>
+<g transform="translate(-84 44)"><circle r="28" fill="#40204c" stroke-width="3"/><circle r="17" fill="url(#art4-face)"/><circle r="8" fill="#181125"/></g><g transform="translate(-134 -36)"><circle r="28" fill="#40204c" stroke-width="3"/><circle r="17" fill="url(#art4-face)"/><circle r="8" fill="#181125"/></g><g transform="translate(-22 -93)"><circle r="28" fill="#40204c" stroke-width="3"/><circle r="17" fill="url(#art4-face)"/><circle r="8" fill="#181125"/></g><g transform="translate(77 -38)"><circle r="28" fill="#40204c" stroke-width="3"/><circle r="17" fill="url(#art4-face)"/><circle r="8" fill="#181125"/></g>
+<path d="M77 -18v18m-31 32V15L61 0h32l15 15v17" stroke="#ffafd7" stroke-width="11"/>
+<path d="M12 32v-13h13m104 0h13v13m0 63v13h-13m-104 0H12V95" stroke="#ffdc8b" stroke-width="3"/>
+<g transform="translate(77 54)" stroke-linejoin="round">
+<path d="M-34 0l34 17v32l-34 -17z" fill="#a5397c"/>
+<path d="M34 0L0 17v32l34 -17z" fill="#40204c"/>
+<path d="M0 -17L34 0 0 17 -34 0Z" fill="#ffdc8b"/></g></g></g></g>
+<rect width="1200" height="288" fill="url(#art4-shade)"/>
+<g fill="#fa80c7" transform="translate(57 52)"><path d="M0 24L14 0h10L10 24zm17 0L31 0h10L27 24zm17 0L41 12l7 12z"/></g>
+<text x="120" y="73" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="6" fill="#ffafd7">AWESOME</text>
+<text x="53" y="165" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="82" letter-spacing="-2.8" fill="#f9fbff">VLA Harness</text>
+<text x="58" y="227" font-family="Arial, sans-serif" font-size="27" fill="#ffafd7" xml:space="preserve">Evaluation   /   Robotics   /   Runtime</text>
+</svg>

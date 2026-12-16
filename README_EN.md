@@ -1,9 +1,27 @@
-# Awesome VLA Harness
+<div align="center">
 
-> A curated, evidence-based list of VLA / LLM / Agent harnesses, evaluation
-> frameworks, robot benchmarks, runtimes, and harness research.
->
-> The primary language of this repository is Chinese; see [README.md](README.md).
+# ![Awesome VLA Harness](assets/banner.svg)
+
+Tools and research for running vision-language-action models and evaluating them in robot environments.
+
+[![Validate](https://github.com/qhy991/awesome-vla-harness/actions/workflows/validate.yml/badge.svg)](https://github.com/qhy991/awesome-vla-harness/actions/workflows/validate.yml)
+[![Links](https://github.com/qhy991/awesome-vla-harness/actions/workflows/links.yml/badge.svg)](https://github.com/qhy991/awesome-vla-harness/actions/workflows/links.yml)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+
+**[中文](README.md) · [Examples](examples/) · [Research](#research-frontier) · [Architecture](docs/harness-architecture.md) · [Contribute](#contributing)**
+
+</div>
+
+## Contents
+
+| Task | Start here |
+| :--- | :--- |
+| **Evaluate a robot policy** | [VLA harnesses](#core-vla-harnesses) · [Simulators and benchmarks](#benchmarks-and-simulators) |
+| **Set up data and environments** | [Robotics stacks](#robotics-stacks) · [Dataset example](examples/lerobot-dataset/) |
+| **Evaluate language models and agents** | [LLM evaluation](#llm-evaluation-harnesses) · [Agent harnesses](#agent-harnesses) |
+
+<details>
+<summary><b>Scope, project types and maintenance status</b></summary>
 
 ## Scope
 
@@ -32,6 +50,8 @@ Types: `VLA-Eval`, `LLM-Eval`, `Agent-Harness`, `Robot-Stack`, `Benchmark`,
 Volatile metrics (stars, forks, last push) are **not** written into the
 Markdown. They live in `data/projects.yaml` under `github_snapshot` and are
 refreshed by GitHub Actions with an explicit `fetched_at` timestamp.
+
+</details>
 
 ## Core VLA Harnesses
 
@@ -64,6 +84,8 @@ refreshed by GitHub Actions with an explicit `fetched_at` timestamp.
 - 🟡 [SimplerEnv](https://github.com/simpler-env/SimplerEnv) — `Benchmark` · MIT
 - 🟡 [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO) — `Benchmark` · MIT (code)
 
+[↑ Back to index](#contents)
+
 ## Research Frontier
 
 - [Life-Harness](https://arxiv.org/abs/2605.22166) — runtime harness adaptation for frozen LLM agents
@@ -82,6 +104,8 @@ refreshed by GitHub Actions with an explicit `fetched_at` timestamp.
 - [Genie Master-Harness](https://arxiv.org/abs/2612.06958) — embodied runtime harness with a bidirectional execution protocol and retained task state for persistent multi-robot work. First author: JianHeng Song. Corresponding: -. Affiliation: -.
 - [Thinker-RSI](https://arxiv.org/abs/2612.18668) — three-system humanoid harness with dual-loop harness and policy recursive self-improvement. First author: Peng Gao. Corresponding: -. Affiliation: Thinker Team, UBTECH.
 - [Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement](https://arxiv.org/abs/2612.05648) — four-stage trajectory diagnosis supplying structured failure analysis for harness-level RSI. First author: Sida He. Corresponding: Qi Tian. Affiliation: Huawei Inc., China.
+
+[↑ Back to index](#contents)
 
 ## Contributing
 
