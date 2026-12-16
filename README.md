@@ -140,8 +140,11 @@
 
 ## Research Frontier
 
-- [Life-Harness](https://arxiv.org/abs/2605.22166)
-  — Runtime harness adaptation for frozen LLM agents.
+[设计与评测](#设计与评测) · [操作与适应](#操作与适应) · [导航与执行](#导航与执行) · [诊断与自我改进](#诊断与自我改进)
+
+### 设计与评测
+
+固定模型、任务划分和计算预算后，哪些组件改变了结果？
 
 - [Rethinking the Evaluation of Harness Evolution for Agents](https://arxiv.org/abs/2607.12227)
   — Harness evolution 的预算公平性、过拟合与 held-out evaluation。
@@ -152,29 +155,32 @@
 - [HarnessCompass](https://arxiv.org/abs/2608.01918)
   — 约束式、component-wise automatic harness evolution。
 
-- [RoboEvo²](https://arxiv.org/abs/2611.34675)
-  — 机器人 harness 与 VLA policy 的递归共同演化。
-  First author: Chenzhi Liu · Corresponding: Xiaojuan Qi · Affiliation: CUHK-Shenzhen; CityU HK; HKU; Zhejiang University; SUSTech
+- [Life-Harness](https://arxiv.org/abs/2605.22166)
+  — Runtime harness adaptation for frozen LLM agents.
 
-- [RoboHarness-RL](https://arxiv.org/abs/2611.32016)
-  — 通过多轮强化学习提升 VLM 机器人 harness 的工具调用能力。
-  First author: Liyang Li · Corresponding: Chunhua Shen · Affiliation: Zhejiang University; State Key Lab of CAD & CG
+### 操作与适应
+
+区分工具调用、记忆和模型权重更新各自带来的变化。
 
 - [Embo-Harness](https://arxiv.org/abs/2611.31201)
   — Frontier-model-as-policy 机器人 harness 的组件研究。
   First author: Xiao-Ming Wu · Corresponding: Chen Change Loy · Affiliation: NTU; ACE Robotics; SenseTime; Xiamen University; Lenovo Robotics Lab; University of Connecticut
 
+- [CRAFT](https://arxiv.org/abs/2611.19952)
+  — 带作用域感知适应的机器人 Agent Harness。
+  First author: Peng Zhang · Corresponding: - · Affiliation: Australian National University
+
 - [Embodied-Harness](https://arxiv.org/abs/2611.27689)
   — 不改模型参数，用执行证据递归改进机器人 harness。
   First author: Zhenxuan Fan · Corresponding: Wenqiao Zhang · Affiliation: Zhejiang University; Huazhong University of Science and Technology
 
-- [NavRSI](https://arxiv.org/abs/2611.27499)
-  — 面向视觉语言导航的递归 harness 自我改进。
-  First author: Guangzhao Dai · Corresponding: Bin Zhu · Affiliation: Singapore Management University; Renmin University of China; Fudan University; NJUST
+- [RoboHarness-RL](https://arxiv.org/abs/2611.32016)
+  — 通过多轮强化学习提升 VLM 机器人 harness 的工具调用能力。
+  First author: Liyang Li · Corresponding: Chunhua Shen · Affiliation: Zhejiang University; State Key Lab of CAD & CG
 
-- [CRAFT](https://arxiv.org/abs/2611.19952)
-  — 带作用域感知适应的机器人 Agent Harness。
-  First author: Peng Zhang · Corresponding: - · Affiliation: Australian National University
+### 导航与执行
+
+哪个组件保存任务状态？谁决定何时重新规划？
 
 - [ANCHOR](https://arxiv.org/abs/2612.02981)
   — 面向零样本导航与移动操作的 executive runtime harness。
@@ -184,21 +190,33 @@
   — 耦合 reasoning 与 VLA 执行闭环的双脑导航 harness。
   First author: Ning Yang · Corresponding: Yan Huang · Affiliation: Nanjing University; CASIA; UCAS; Beihang University; FiveAges
 
-- [Robota-RSI](https://arxiv.org/abs/2612.13193)
-  — 统一 harness 预训练、技能固化和后训练的递归自我改进框架。
-  First author: Yunze Liu · Corresponding: Han Cai · Affiliation: NVIDIA
+- [NavRSI](https://arxiv.org/abs/2611.27499)
+  — 面向视觉语言导航的递归 harness 自我改进。
+  First author: Guangzhao Dai · Corresponding: Bin Zhu · Affiliation: Singapore Management University; Renmin University of China; Fudan University; NJUST
 
 - [Genie Master-Harness](https://arxiv.org/abs/2612.06958)
   — 用双向 EEP 接口与保留任务状态、反思记忆支撑多机器人长期工作的 embodied runtime harness。
   First author: JianHeng Song · Corresponding: - · Affiliation: -
 
-- [Thinker-RSI](https://arxiv.org/abs/2612.18668)
-  — 在 S2/S1/S0 三系统结构上做 Harness 与 Policy 双环递归自我改进的 humanoid harness。
-  First author: Peng Gao · Corresponding: - · Affiliation: Thinker Team, UBTECH
+### 诊断与自我改进
+
+哪些执行证据触发更新？更新的是执行框架、策略，还是两者？
 
 - [Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement](https://arxiv.org/abs/2612.05648)
   — 四阶段轨迹诊断流程，为 harness 级 RSI 提供结构化失败归因。
   First author: Sida He · Corresponding: Qi Tian · Affiliation: Huawei Inc., China
+
+- [Robota-RSI](https://arxiv.org/abs/2612.13193)
+  — 统一 harness 预训练、技能固化和后训练的递归自我改进框架。
+  First author: Yunze Liu · Corresponding: Han Cai · Affiliation: NVIDIA
+
+- [RoboEvo²](https://arxiv.org/abs/2611.34675)
+  — 机器人 harness 与 VLA policy 的递归共同演化。
+  First author: Chenzhi Liu · Corresponding: Xiaojuan Qi · Affiliation: CUHK-Shenzhen; CityU HK; HKU; Zhejiang University; SUSTech
+
+- [Thinker-RSI](https://arxiv.org/abs/2612.18668)
+  — 在 S2/S1/S0 三系统结构上做 Harness 与 Policy 双环递归自我改进的 humanoid harness。
+  First author: Peng Gao · Corresponding: - · Affiliation: Thinker Team, UBTECH
 
 详见 [entries/research-frontier.md](entries/research-frontier.md)。
 

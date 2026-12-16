@@ -26,6 +26,39 @@ action realization 与 trajectory regulation 相关干预，
 
 ---
 
+### ANCHOR
+
+- Paper: <https://arxiv.org/abs/2612.02981>
+- First author: Aathman Tharmasanthiran
+- Corresponding author: -
+- Affiliation: Cisco Systems, Inc.; Purdue University
+
+将任务状态、视觉 grounding 和不可逆动作控制拆出基础模型上下文，
+作为零样本导航与移动操作的 executive runtime harness。
+
+### LoopVLN
+
+- Paper: <https://arxiv.org/abs/2612.08956>
+- First author: Ning Yang
+- Corresponding author: Yan Huang
+- Affiliation: Nanjing University; Institute of Automation, Chinese Academy of Sciences; University of the Chinese Academy of Sciences; Beihang University; FiveAges
+
+用高层 reasoning 与本地 VLA 执行两个闭环组成双脑 harness，
+减少局部动作对昂贵基础模型的频繁调用。
+
+### Genie Master-Harness
+
+- Paper: <https://arxiv.org/abs/2612.06958>
+- First author: JianHeng Song
+- Corresponding author: -
+- Affiliation: -
+
+提出可扩展、双向的 Embodied Execution Protocol（EEP），把能力调用、策略引导、物理反馈
+与任务连续性收在同一接口层；并用保留的任务状态与异步反思、记忆支撑多机器人长期任务的
+协调、评估与恢复。
+
+---
+
 ## harness-evaluation
 
 ### Rethinking the Evaluation of Harness Evolution for Agents
@@ -63,6 +96,40 @@ action realization 与 trajectory regulation 相关干预，
 
 探索约束式、component-wise 的 automatic harness evolution，
 并强调向 held-out task / 不同模型的 transfer。
+
+---
+
+### Robota-RSI
+
+- Paper: <https://arxiv.org/abs/2612.13193>
+- First author: Yunze Liu
+- Corresponding author: Han Cai
+- Affiliation: NVIDIA
+
+在权重冻结的条件下，通过执行反馈让 coding agents 修订 harness 指令和工具，
+并统一 harness 的预训练、技能固化和后训练。
+
+### Thinker-RSI
+
+- Paper: <https://arxiv.org/abs/2612.18668>
+- First author: Peng Gao
+- Corresponding author: -
+- Affiliation: Thinker Team, UBTECH
+
+在 reasoning agent（S2）、异构技能库（S1）与实时控制系统（S0）三系统结构之上，
+用 Harness RSI 与 Policy RSI 构成双环递归自我改进，让执行经验分别回流到
+任务策略与技能编排，以及底层的 VLA / world-action 模型。
+
+### Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement
+
+- Paper: <https://arxiv.org/abs/2612.05648>
+- First author: Sida He
+- Corresponding author: Qi Tian
+- Affiliation: Huawei Inc., China
+
+把「一次执行为什么失败」拆成描述、组织、归因、核验四个阶段：先按时序保留可见物理事件，
+再将其与任务进度及 planner 决策对齐，最后对照原始证据修正报告中的错误与遗漏；
+产出的结构化诊断作为 harness 级 RSI 的反馈入口。
 
 ---
 
@@ -131,77 +198,6 @@ action realization 与 trajectory regulation 相关干预，
 
 围绕冻结 LLM 的视觉语言导航 harness 进行递归自我改进，
 从闭环经验中优化工具、记忆、Agent 角色和交互策略。
-
----
-
-## runtime-harness
-
-### ANCHOR
-
-- Paper: <https://arxiv.org/abs/2612.02981>
-- First author: Aathman Tharmasanthiran
-- Corresponding author: -
-- Affiliation: Cisco Systems, Inc.; Purdue University
-
-将任务状态、视觉 grounding 和不可逆动作控制拆出基础模型上下文，
-作为零样本导航与移动操作的 executive runtime harness。
-
-### LoopVLN
-
-- Paper: <https://arxiv.org/abs/2612.08956>
-- First author: Ning Yang
-- Corresponding author: Yan Huang
-- Affiliation: Nanjing University; Institute of Automation, Chinese Academy of Sciences; University of the Chinese Academy of Sciences; Beihang University; FiveAges
-
-用高层 reasoning 与本地 VLA 执行两个闭环组成双脑 harness，
-减少局部动作对昂贵基础模型的频繁调用。
-
-### Genie Master-Harness
-
-- Paper: <https://arxiv.org/abs/2612.06958>
-- First author: JianHeng Song
-- Corresponding author: -
-- Affiliation: -
-
-提出可扩展、双向的 Embodied Execution Protocol（EEP），把能力调用、策略引导、物理反馈
-与任务连续性收在同一接口层；并用保留的任务状态与异步反思、记忆支撑多机器人长期任务的
-协调、评估与恢复。
-
----
-
-## harness-evolution
-
-### Robota-RSI
-
-- Paper: <https://arxiv.org/abs/2612.13193>
-- First author: Yunze Liu
-- Corresponding author: Han Cai
-- Affiliation: NVIDIA
-
-在权重冻结的条件下，通过执行反馈让 coding agents 修订 harness 指令和工具，
-并统一 harness 的预训练、技能固化和后训练。
-
-### Thinker-RSI
-
-- Paper: <https://arxiv.org/abs/2612.18668>
-- First author: Peng Gao
-- Corresponding author: -
-- Affiliation: Thinker Team, UBTECH
-
-在 reasoning agent（S2）、异构技能库（S1）与实时控制系统（S0）三系统结构之上，
-用 Harness RSI 与 Policy RSI 构成双环递归自我改进，让执行经验分别回流到
-任务策略与技能编排，以及底层的 VLA / world-action 模型。
-
-### Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement
-
-- Paper: <https://arxiv.org/abs/2612.05648>
-- First author: Sida He
-- Corresponding author: Qi Tian
-- Affiliation: Huawei Inc., China
-
-把「一次执行为什么失败」拆成描述、组织、归因、核验四个阶段：先按时序保留可见物理事件，
-再将其与任务进度及 planner 决策对齐，最后对照原始证据修正报告中的错误与遗漏；
-产出的结构化诊断作为 harness 级 RSI 的反馈入口。
 
 ---
 
